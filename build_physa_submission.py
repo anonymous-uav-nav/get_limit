@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Assemble the elsarticle submission file from the content source.
+"""Assemble the elsarticle-format file from the content source.
 
 WHY A SCRIPT AND NOT A COPY-PASTE
 ---------------------------------
-The Physica A submission file differs from main_physa.tex in exactly two
+The elsarticle-format file differs from main_physa.tex in exactly two
 places: the front matter (elsarticle class, frontmatter environment, ead /
-affiliation syntax) and the back matter (Elsevier declaration headings rather
+affiliation syntax) and the back matter (declaration headings rather
 than MDPI ones).  Everything between them is the same paper.  Reproducing 1300
 lines of body text by hand is how a number silently changes, so the body is
 lifted mechanically from the content source and the assembly is asserted.

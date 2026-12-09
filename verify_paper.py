@@ -518,7 +518,7 @@ def check(fname: str) -> tuple[list[tuple[str, bool, str]], str]:
                            key in sub_flat, f"'{key}' present in submission"))
 
     # ------------------------------------------------ 6.52 innovation narrative
-    # The desk-reject pass of 2026-11-21 rewrote the abstract and the
+    # The narrative pass of 2026-11-21 rewrote the abstract and the
     # introduction around the three-way classification; the classification
     # words themselves are the contribution statement and are locked.
     if fname == "main_physa.tex":
@@ -603,7 +603,7 @@ def main() -> int:
     # Cross-file: the two framings must agree on the ORIGINAL numeric content.
     # They are no longer expected to be identical, because the analytical blocks
     # (scaling, anchoring propositions, the three refuted explanations) were
-    # added to the Physica A framing only.  What must still hold is that nothing
+    # added to the physa framing only.  What must still hold is that nothing
     # in the shared core drifted: every decimal appearing in the Drones framings
     # must also appear in the Physica A one.
     if len(flats) == len(TEXES):

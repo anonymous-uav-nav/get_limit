@@ -11,17 +11,18 @@ paper, and this module exists so the manuscript generator never has to guess.
 """
 from __future__ import annotations
 
-VERSION = "bcg-audit-paper-1.0"
+VERSION = "plra-audit-paper-1.0"
 
 # --------------------------------------------------------------------------
-# title -- candidate 1 of the three in PAPER_OUTLINE.md, chosen for putting the
-# contribution TYPE in the title so it is not read as yet another BCG method
+# title -- the PLRA framing: the audit model is the contribution, the
+# bounded-confidence population is its first application
 # --------------------------------------------------------------------------
-TITLE = ("Parameter Leverage on Emergent Collective Structure in a "
-         "Bounded-Confidence Robot Swarm: A Pre-Registered Audit")
+TITLE = ("Parameter-Leverage Robustness Audit: a pre-registered framework "
+         "for detecting measurement artefacts in agent-based phase "
+         "transitions")
 
-VENUE = "Drones"
-VENUE_PUBLISHER = "MDPI"
+VENUE = ""  # supplied at submission time; not a property of the manuscript
+VENUE_PUBLISHER = ""
 
 # --------------------------------------------------------------------------
 # authors -- verbatim from the user; do not reorder, do not infer roles
