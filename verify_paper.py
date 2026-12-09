@@ -575,9 +575,9 @@ def check(fname: str) -> tuple[list[tuple[str, bool, str]], str]:
         need("gap bridge in related work",
              "is the question the")
         forbid("decorative citation removed", "tokmak2025towards")
-    # The two framings target journals with different scopes.  Physica A
-    # excludes work framed as mechanics or mechanical engineering, so the
-    # engineering vocabulary must NOT survive into the Physica A file; the
+    # The two framings target outlets with different scopes.  The physa
+    # framing excludes work framed as mechanics or mechanical engineering, so
+    # the engineering vocabulary must NOT survive into the physa files; the
     # Drones file is the opposite case and must keep it.
     if fname in ("main_physa.tex", "manuscript_physa2026.tex"):
         for word in ("robot swarm", "unmanned aerial", "uav", "drone"):
@@ -605,7 +605,7 @@ def main() -> int:
     # (scaling, anchoring propositions, the three refuted explanations) were
     # added to the physa framing only.  What must still hold is that nothing
     # in the shared core drifted: every decimal appearing in the Drones framings
-    # must also appear in the Physica A one.
+    # must also appear in the physa one.
     if len(flats) == len(TEXES):
         nums = {k: set(re.findall(r"\d+\.\d+", v)) for k, v in flats.items()}
         base = nums[TEXES[0]]

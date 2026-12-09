@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Phase-diagram figures for the Physica A submission (fig4-fig6).
+"""Phase-diagram figures for the manuscript (fig4-fig6).
 
 Three figures, each doing a different job:
 
